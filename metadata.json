@@ -1,0 +1,5 @@
+{
+  "name": "室內設計報價單生成器",
+  "description": "專業的室內設計報價單生成工具，支援 PDF 與 JPG 下載，並優化中文字體顯示。",
+  "requestFramePermissions": []
+}
